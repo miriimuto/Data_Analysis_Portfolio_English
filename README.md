@@ -10,7 +10,7 @@ During my studies, I especially worked on data analysis on social matters such a
 
 In my free time, I enjoy cooking, doing Japanese tea ceremonies, reading comic books, and watching anime!
 
-[My CV](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/main/Mirii%20Muto%20Harayama%20CV.pdf) in pdf.
+[My CV](https://github.com/miriimuto/Data_Analysis_Portfolio_English/blob/1ccb119f5d938060fdc645ca2e5cf83cbc5c7dd0/Resume_Mirii%20Harayama.pdf) in pdf.
 
 This is a repository to showcase skills, share projects and track my progress in Data Analytics / Data Science related topics.
 
